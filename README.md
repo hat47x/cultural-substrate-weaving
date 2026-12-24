@@ -16,7 +16,7 @@
 |---|---|
 | [SKILL.md](skills/cultural-substrate-weaving/SKILL.md) | 七段階の進め方 |
 | [systems.md](skills/cultural-substrate-weaving/references/systems.md) | 価値の高い体系の見分け方と、重ね方 |
-| [systems/](skills/cultural-substrate-weaving/references/systems/) | 易、五行と五大、セフィロトとパス、時の輪と運び。体系ごとの手順 |
+| [systems/](skills/cultural-substrate-weaving/references/systems/) | 易、五行と五大、セフィロトとパス、時の輪と運び、人物を見る体系。体系ごとの手順 |
 | [teidan.md](skills/cultural-substrate-weaving/references/teidan.md) | 開き手・読み手・結び手の三者で案を検討する鼎談 |
 | [techniques.md](skills/cultural-substrate-weaving/references/techniques.md) | 質感への移し方、見せる段階、人物、運命、深さの見方 |
 | [docs/early-skill.md](docs/early-skill.md) | 初期版スキルの全文。歴史の資料 |
