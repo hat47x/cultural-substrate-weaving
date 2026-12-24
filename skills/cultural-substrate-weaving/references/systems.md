@@ -30,7 +30,7 @@
 
 まとめて [cycles-and-flow.md](systems/cycles-and-flow.md) にある。
 
-人物の体の癖と振る舞いをそろえるときは、[織り込みの技法](weaving-techniques.md)の1.9にある体癖を使う。
+人物の体の癖と振る舞いをそろえるときは、[見方と技法](techniques.md)の「人物を見る」を開く。
 
 ## 重ね方
 
