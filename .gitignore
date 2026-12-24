@@ -1,19 +1,21 @@
-# 執筆中の原稿・作業記録・私的資料
+# 原稿、作業記録、私的な資料
 work/
 local/
 outputs/
 .living-lab/
+.yomiyasu/
 .tmp/
 
-# 配布物は必要なときに手元で作る
+# 手元で作る配布物
 *.zip
 dist/
 
-# 認証情報・環境・端末固有ファイル
+# 環境ごとのファイル
 .env
 .env.*
 *.secret
 .venv/
 __pycache__/
+.pytest_cache/
 .DS_Store
 Thumbs.db
