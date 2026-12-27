@@ -61,6 +61,7 @@ description: 易（周易・断易）・五行・五大・セフィロトとパ�
 |---|---|
 | 気づきや驚きの、別の現れ方 | [八つの働き](references/techniques.md#変化の届き方を八つの働きで見る) |
 | 同じ思いや物の、別の濃さ | [五大](references/systems/wuxing-wuda.md)。気配、息、熱、濡れた跡、手に残る物 |
+| 文章や考えの、濃淡とそのわけ | [五大の密度](references/systems/wuxing-wuda.md#密度--文章と考えの濃さを五大で読む)。濃さを読み、わけを別の体系に尋ねる |
 | 場面と場面の間に、抜けている一歩 | [状態の格子](references/systems/wuxing-wuda.md#升から升への動き)。跳んだ升の間にある言葉 |
 | この先の、別の分かれ道 | [易](references/systems/yi.md)の六つの変爻 |
 | 同じ所へ着く、別の道 | [セフィロト](references/systems/sephiroth.md)の、二つの場所を結ぶ道 |
