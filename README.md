@@ -15,12 +15,13 @@
 | ファイル | 内容 |
 |---|---|
 | [SKILL.md](skills/cultural-substrate-weaving/SKILL.md) | 八段階の進め方 |
-| [systems.md](skills/cultural-substrate-weaving/references/systems.md) | 価値の高い体系の見分け方と、重ね方 |
+| [systems.md](skills/cultural-substrate-weaving/references/systems.md) | 体系の一覧、手ざわりから引く表、重ね方 |
 | [systems/](skills/cultural-substrate-weaving/references/systems/) | 易（周易と断易）、五行と五大、セフィロトとパス、十干と十二支、四柱推命、時の輪と運び、人物を見る体系。体系ごとの手順 |
-| [directing.md](skills/cultural-substrate-weaving/references/directing.md) | 対象の声を聞いて手ざわりを一文にし、体系の向け先を決める。分野を問わない |
+| [directing.md](skills/cultural-substrate-weaving/references/directing.md) | 対象の声を聞いて手ざわりを一文にし、方針を言葉にし、体系の向け先を決める。分野を問わない |
 | [skeleton.md](skills/cultural-substrate-weaving/references/skeleton.md) | これから書く作品の骨格を、材料から見つける |
 | [teidan.md](skills/cultural-substrate-weaving/references/teidan.md) | 開き手・読み手・結び手の三者で案を検討する鼎談。反例を出して重ねる手順 |
-| [techniques.md](skills/cultural-substrate-weaving/references/techniques.md) | 質感への移し方、変化の届き方、見せる段階、人物、運命、深さの見方 |
+| [techniques.md](skills/cultural-substrate-weaving/references/techniques.md) | 質感への移し方、変化の届き方、見せる段階、運命、深さ、先に作られたものに学ぶこと、別の媒体へ渡すこと |
+| [sources.md](skills/cultural-substrate-weaving/references/sources.md) | 伝統の知見を、どこまで確かめたか |
 | [docs/early-skill.md](docs/early-skill.md) | 初期版スキルの全文。歴史の資料 |
 | [docs/restart.md](docs/restart.md) | 作り直した理由、試した結果、過去の資料の場所 |
 
