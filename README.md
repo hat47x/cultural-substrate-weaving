@@ -19,6 +19,7 @@
 | [layering.md](skills/cultural-substrate-weaving/references/layering.md) | 体系を重ねる方式。長さ、受け持ち、巡りの層を行き来し、答えられなかった問いを渡し、層の間を読む |
 | [systems/](skills/cultural-substrate-weaving/references/systems/) | 易（周易と断易）、五行と五大、セフィロトとパス、アーユルヴェーダ、因明、サーカーの社会論、十干と十二支、四柱推命、条件と巡り（縁起）、長い時間（還暦、占星術の周期、ユガ）、味わい（ラサ）、六つの役（文法のカーラカ）、四つの心（慈悲喜捨）、場所と候（風水、七十二候）、時の輪と運び、人物を見る体系。体系ごとの手順 |
 | [directing.md](skills/cultural-substrate-weaving/references/directing.md) | 対象の声を聞いて手ざわりを一文にし、方針を言葉にし、体系の向け先を決める。分野を問わない |
+| [autonomy.md](skills/cultural-substrate-weaving/references/autonomy.md)、[seeds.md](skills/cultural-substrate-weaving/references/seeds.md) | 作り手の返事を待たずに、調べ、書き、比べ、止まるまでの手順と、一言の代わりになる種 |
 | [essay.md](skills/cultural-substrate-weaving/references/essay.md) | エッセイ、評論、調べて書く連載を読むときの、小説と違うところ |
 | [skeleton.md](skills/cultural-substrate-weaving/references/skeleton.md) | これから書く作品の骨格を、材料から見つける |
 | [teidan.md](skills/cultural-substrate-weaving/references/teidan.md) | 開き手・読み手・結び手の三者で案を検討する鼎談。反例を出して重ねる手順 |
