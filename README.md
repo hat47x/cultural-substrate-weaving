@@ -15,7 +15,8 @@
 | ファイル | 内容 |
 |---|---|
 | [SKILL.md](skills/cultural-substrate-weaving/SKILL.md) | 八段階の進め方 |
-| [systems.md](skills/cultural-substrate-weaving/references/systems.md) | 体系の一覧、手ざわりから引く表、重ね方 |
+| [systems.md](skills/cultural-substrate-weaving/references/systems.md) | 体系の一覧、手ざわりから引く表 |
+| [layering.md](skills/cultural-substrate-weaving/references/layering.md) | 体系を重ねる方式。長さ、受け持ち、巡りの層を行き来し、答えられなかった問いを渡し、層の間を読む |
 | [systems/](skills/cultural-substrate-weaving/references/systems/) | 易（周易と断易）、五行と五大、セフィロトとパス、アーユルヴェーダ、因明、サーカーの社会論、十干と十二支、四柱推命、条件と巡り（縁起）、長い時間（還暦、占星術の周期、ユガ）、時の輪と運び、人物を見る体系。体系ごとの手順 |
 | [directing.md](skills/cultural-substrate-weaving/references/directing.md) | 対象の声を聞いて手ざわりを一文にし、方針を言葉にし、体系の向け先を決める。分野を問わない |
 | [essay.md](skills/cultural-substrate-weaving/references/essay.md) | エッセイ、評論、調べて書く連載を読むときの、小説と違うところ |
