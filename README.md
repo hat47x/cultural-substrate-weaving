@@ -1,6 +1,6 @@
 # CSW — 文化的体系で作品を深める
 
-易、五行、五大、セフィロトとパスなどの文化的体系を、作品を読み直す軸として使い、小説・物語・エッセイを深めるための、生成AI向けのスキルです。いまは小説の執筆を通して育てています。
+易、五行、五大、セフィロトとパスなどの文化的体系を、作品を読み直す軸として使い、小説・物語・エッセイを深めるための、生成AI向けのスキルです。小説の執筆を通して育て、調べて書く連載へ広げ始めています。
 
 このスキルが持つのは、体系の知識と、作品の見方です。何を目指すか、体系をどこまで表に出すか、見えたものを採るかは、作品ごとの方針と、書く人の判断に委ねます。
 
@@ -16,8 +16,9 @@
 |---|---|
 | [SKILL.md](skills/cultural-substrate-weaving/SKILL.md) | 八段階の進め方 |
 | [systems.md](skills/cultural-substrate-weaving/references/systems.md) | 体系の一覧、手ざわりから引く表、重ね方 |
-| [systems/](skills/cultural-substrate-weaving/references/systems/) | 易（周易と断易）、五行と五大、セフィロトとパス、十干と十二支、四柱推命、時の輪と運び、人物を見る体系。体系ごとの手順 |
+| [systems/](skills/cultural-substrate-weaving/references/systems/) | 易（周易と断易）、五行と五大、セフィロトとパス、アーユルヴェーダ、因明、サーカーの社会論、十干と十二支、四柱推命、時の輪と運び、人物を見る体系。体系ごとの手順 |
 | [directing.md](skills/cultural-substrate-weaving/references/directing.md) | 対象の声を聞いて手ざわりを一文にし、方針を言葉にし、体系の向け先を決める。分野を問わない |
+| [essay.md](skills/cultural-substrate-weaving/references/essay.md) | エッセイ、評論、調べて書く連載を読むときの、小説と違うところ |
 | [skeleton.md](skills/cultural-substrate-weaving/references/skeleton.md) | これから書く作品の骨格を、材料から見つける |
 | [teidan.md](skills/cultural-substrate-weaving/references/teidan.md) | 開き手・読み手・結び手の三者で案を検討する鼎談。反例を出して重ねる手順 |
 | [techniques.md](skills/cultural-substrate-weaving/references/techniques.md) | 質感への移し方、変化の届き方、見せる段階、運命、深さ、先に作られたものに学ぶこと、別の媒体へ渡すこと |
