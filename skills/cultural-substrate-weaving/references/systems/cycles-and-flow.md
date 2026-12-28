@@ -1,6 +1,6 @@
 # 時の輪と、運び — 巡り、戻り、つなぐ
 
-十干と十二支は [ganzhi.md](ganzhi.md) にある。
+十干と十二支は [ganzhi.md](ganzhi.md)、一生より長い輪は [long-time.md](long-time.md)、輪が回り続ける条件は [conditions.md](conditions.md) にある。
 
 ## 七曜 — 五行を、月と日で包む
 
