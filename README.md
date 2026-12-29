@@ -29,7 +29,7 @@
 | [essay.md](skills/cultural-substrate-weaving/references/essay.md) | エッセイ、評論、調べて書く連載を読むときの、小説と違うところ |
 | [skeleton.md](skills/cultural-substrate-weaving/references/skeleton.md) | これから書く作品の骨格を、材料から見つける |
 | [teidan.md](skills/cultural-substrate-weaving/references/teidan.md) | 開き手・読み手・結び手の三者で案を検討する鼎談。反例を出して重ねる手順 |
-| [techniques.md](skills/cultural-substrate-weaving/references/techniques.md) | 質感への移し方、変化の届き方、見せる段階、運命、深さ、先に作られたものに学ぶこと、別の媒体へ渡すこと |
+| [techniques.md](skills/cultural-substrate-weaving/references/techniques.md) | 像や手立ての選び方、質感への移し方、変化の届き方、見せる段階、運命、深さ、先に作られたものに学ぶこと、別の媒体へ渡すこと |
 | [sources.md](skills/cultural-substrate-weaving/references/sources.md) | 伝統の知見を、どこまで確かめたか |
 | [docs/early-skill.md](docs/early-skill.md) | 初期版スキルの全文。歴史の資料 |
 | [docs/restart.md](docs/restart.md) | 作り直した理由、試した結果、過去の資料の場所 |
