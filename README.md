@@ -22,6 +22,7 @@
 | [systems/](skills/cultural-substrate-weaving/references/systems/) | 易（周易と断易）、五行と五大、セフィロトとパス、アーユルヴェーダ、因明、サーカーの社会論、十干と十二支、四柱推命、条件と巡り（縁起）、長い時間（還暦、占星術の周期、ユガ）、味わい（ラサ）、六つの役（文法のカーラカ）、四つの心（慈悲喜捨）、場所と候（風水、七十二候）、時の輪と運び、人物を見る体系。体系ごとの手順 |
 | [directing.md](skills/cultural-substrate-weaving/references/directing.md) | 対象の声を聞いて手ざわりを一文にし、方針を言葉にし、体系の向け先を決める。分野を問わない |
 | [autonomy.md](skills/cultural-substrate-weaving/references/autonomy.md)、[seeds.md](skills/cultural-substrate-weaving/references/seeds.md) | 作り手の返事を待たずに、調べ、書き、比べ、止まるまでの手順と、一言の代わりになる種 |
+| [facilitation.md](skills/cultural-substrate-weaving/references/facilitation.md) | 進行役の席。議論の地図を書き、ひらく、固める、調べる、揺さぶる、結ぶの番を決める。問い詰める、調べる、文を整えるほかのスキルとの組み方 |
 | [kj.md](skills/cultural-substrate-weaving/references/kj.md) | 多くの材料を束ね、並べ、空いた所を読む。KJ法に学んだ手順 |
 | [ideation.md](skills/cultural-substrate-weaving/references/ideation.md) | 離れた入口から案を出し、一つに結ぶ。分野を問わない |
 | [scene.md](skills/cultural-substrate-weaving/references/scene.md) | 小説の場面、台詞、語りの近さ、文の運び |
