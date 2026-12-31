@@ -19,8 +19,9 @@
 | [SKILL.md](skills/cultural-substrate-weaving/SKILL.md) | 八段階の進め方 |
 | [systems.md](skills/cultural-substrate-weaving/references/systems.md) | 体系の一覧、手ざわりから引く表 |
 | [layering.md](skills/cultural-substrate-weaving/references/layering.md) | 体系を重ねる方式。長さ、受け持ち、巡りの層を行き来し、答えられなかった問いを渡し、層の間を読む |
-| [systems/](skills/cultural-substrate-weaving/references/systems/) | 易（周易と断易）、五行と五大、セフィロトとパス、アーユルヴェーダ（因、状態と巡りと手立て、サブ・ドーシャと補助生気）、サーンキヤ、因明、サーカーの社会論、十干と十二支、四柱推命、条件と巡り（縁起）、長い時間（還暦、占星術の周期、ユガ）、味わい（ラサ）、六つの役（文法のカーラカ）、四つの心（慈悲喜捨）、体の感じ、体と心の異変、経脈と奇経とツボ、三つの道とチャクラとマルマ、それらを結ぶ参照、錬金術、内なる世界の危うい所、場所と候（風水、七十二候）、時の輪と運び、人物を見る体系。体系ごとの手順 |
+| [systems/](skills/cultural-substrate-weaving/references/systems/) | 易（周易と断易）、五行と五大、セフィロトとパス、アーユルヴェーダ（因、状態と巡りと手立て、サブ・ドーシャと補助生気）、サーンキヤ、因明、サーカーの社会論、十干と十二支、四柱推命、条件と巡り（縁起）、長い時間（還暦、占星術の周期、ユガ）、味わい（ラサ）、六つの役（文法のカーラカ）、四つの心（慈悲喜捨）、体の感じ、体と心の異変、経脈と奇経とツボ、三つの道とチャクラとマルマ、それらを結ぶ参照、二人のあいだ、錬金術、内なる世界の危うい所、場所と候（風水、七十二候）、時の輪と運び、人物を見る体系。体系ごとの手順 |
 | [crossing.md](skills/cultural-substrate-weaving/references/crossing.md) | 情、思い、体、行いの知見を別々に出し、つき合わせて結ぶ手順と、確かめた結び目の表 |
+| [linking.md](skills/cultural-substrate-weaving/references/linking.md) | 体系どうしのつながり方の十、向かい合う軸、同じ名の違う所、深さの物差し、現れる向きと返る向き、受けきれないとき、余ったもの |
 | [directing.md](skills/cultural-substrate-weaving/references/directing.md) | 対象の声を聞いて手ざわりを一文にし、方針を言葉にし、体系の向け先を決める。分野を問わない |
 | [autonomy.md](skills/cultural-substrate-weaving/references/autonomy.md)、[seeds.md](skills/cultural-substrate-weaving/references/seeds.md) | 作り手の返事を待たずに、調べ、書き、比べ、止まるまでの手順と、一言の代わりになる種 |
 | [facilitation.md](skills/cultural-substrate-weaving/references/facilitation.md) | 進行役の席。議論の地図を書き、ひらく、固める、調べる、揺さぶる、結ぶの番を決める。問い詰める、調べる、文を整えるほかのスキルとの組み方 |
