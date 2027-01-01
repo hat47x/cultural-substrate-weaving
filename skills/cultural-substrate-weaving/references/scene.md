@@ -82,7 +82,7 @@
 - いちばん楽な手（尋ねる、断る、帰る）を、なぜ誰も選ばないのか。
 - どこから入り、どこで離れるか。一つ早く離れると、一つ遅く残ると、何が変わるか。
 
-重ねる体系：[易の変爻](systems/yi.md)、[四つの縁](systems/conditions.md)、[連句](systems/cycles-and-flow.md)。
+重ねる体系：[易の変爻](systems/yi.md)、[四つの縁と、因果の立つ所](systems/conditions.md)、[相手か、像か](techniques.md#向き合うものは相手か像か)、[連句](systems/cycles-and-flow.md)。
 
 ## 文の運び
 
