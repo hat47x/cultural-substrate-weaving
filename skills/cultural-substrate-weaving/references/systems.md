@@ -36,7 +36,7 @@
 | **内なる世界の、危うい所** | 状態と移り変わり | 望んだ姿で来るもの、見分ける問い、戻る手がかりと、残るもの | [inner-dangers.md](systems/inner-dangers.md) |
 | **場所と候**（風水、七十二候） | 地の形、循環 | どこから来て、どこで止まるか。その土地の、いまの五日 | [place.md](systems/place.md) |
 | 因明 | 吟味 | どうやって知ったか、理由が結論を支えているか、相手も認めるか | [inmyo.md](systems/inmyo.md) |
-| サーカーの社会論 | 循環 | 集団のよい働きが害に変わる過程、仲間への思いが引く線、つりあい | [sarkar.md](systems/sarkar.md) |
+| サーカーの社会論 | 循環 | アーユルヴェーダの見立てを集まりへ移した読み。集団のよい働きが害に変わる過程、仲間への思いが引く線、つりあい、床と余りと蓄え | [sarkar.md](systems/sarkar.md) |
 | 断易 | 状態と移り変わり | 一つの事の成否、助けと妨げ、時期 | [duanyi.md](systems/duanyi.md) |
 | 十干と十二支 | 循環 | 育つものの段階と、それが立つ時と場所。六十の組み合わせ | [ganzhi.md](systems/ganzhi.md)、一覧は [ganzhi-60.md](systems/ganzhi-60.md) |
 | 四柱推命 | 循環 | 一人の成り立ち、まわりとの十の関係、十年ごとの変わり目 | [sizhu.md](systems/sizhu.md) |
